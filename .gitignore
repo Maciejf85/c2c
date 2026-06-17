@@ -1,0 +1,43 @@
+# ==========================================================================
+# PrestaShop — wersjonujemy TYLKO własny kod (whitelist).
+# Strategia: ignorujemy wszystko, a poniżej jawnie wpuszczamy nasze rzeczy.
+# Aby dodać kolejny własny moduł/motyw: dopisz dwie linie wg wzoru niżej.
+# ==========================================================================
+
+# --- 1. Ignoruj wszystko w katalogu głównym --------------------------------
+/*
+
+# --- 2. Wpuść pliki projektowe / narzędzia ---------------------------------
+!/.gitignore
+!/.php-cs-fixer.dist.php
+!/phpstan.neon.dist
+!/Makefile
+!/composer.json
+!/README.md
+
+# --- 3. Wpuść override (własne nadpisania rdzenia) -------------------------
+!/override
+
+# --- 4. Wpuść własne / zewnętrzne moduły -----------------------------------
+#       (rdzeń PrestaShop pozostaje ignorowany)
+!/modules
+/modules/*
+!/modules/custombanners
+!/modules/ets_megamenu
+!/modules/klaviyopsautomation
+!/modules/productseverywhere
+
+# --- 5. Wpuść motyw classic (gdybyś go modyfikował) ------------------------
+#       Jeśli zrobisz własny motyw "moj-motyw", dodaj: !/themes/moj-motyw
+!/themes
+/themes/*
+!/themes/classic
+
+# --- 6. W obrębie wpuszczonych katalogów i tak ignoruj śmieci --------------
+.DS_Store
+**/node_modules/
+**/vendor/
+**/cache/
+**/*.log
+*.swp
+themes/classic/assets/cache/

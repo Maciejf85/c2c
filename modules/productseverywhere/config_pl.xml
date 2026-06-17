@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<module>
+    <name>productseverywhere</name>
+    <displayName><![CDATA[Products carousel and slider]]></displayName>
+    <version><![CDATA[1.1.6]]></version>
+    <description><![CDATA[Products carousel and slider. Show products everywhere in your shop. You can configure which products do you want to show, what will be his audience and where will be shown them in the shop.]]></description>
+    <author><![CDATA[idnovate]]></author>
+    <tab><![CDATA[front_office_features]]></tab>
+    <is_configurable>1</is_configurable>
+    <need_instance>1</need_instance>
+</module>
